@@ -1,0 +1,25 @@
+name: cmpb-spatial-ambiguity
+
+# Reproduction environment for the formal major-revision analysis only.
+# Versions record the environment used on 2026-07-23.  The CUDA build was
+# exercised on Windows with an NVIDIA GeForce RTX 4090; a CPU-only PyTorch
+# installation may be substituted for CPU reproduction, with longer runtime.
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8.20
+  - numpy=1.24.3
+  - pandas=2.0.3
+  - scipy=1.10.1
+  - pillow=10.4.0
+  - matplotlib=3.7.5
+  - scikit-learn=1.3.2
+  - pytorch=1.13.1
+  - pytorch-cuda=11.7
+  - pip
+  - pip:
+      # Used only by code/scripts/59_render_major_revision_pdf_qa.py.
+      - pypdfium2==5.11.0

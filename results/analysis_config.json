@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-07-24T09:50:03.652515+00:00",
+  "script": "code\\scripts\\72_analyze_grouped_nested_oof_ablation.py",
+  "script_sha256": "119e1ada2b645bbcc990298abe4cd623ae09b6d89207c5561f6a53b913c97379",
+  "frozen_protocol_sha256": "a367a969b6a3ac735666e75044d56b8f8daea6440a2c0bebfdb8f7c18db36a7c",
+  "n_images": 2155,
+  "n_groups": 1977,
+  "outer_folds": 3,
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 2026072403,
+  "high_target_threshold": 0.6379710178569209,
+  "formal_run_directories": {
+    "0": {
+      "direct_image_regression": "direct_image_regression_formal_v2",
+      "rater_conditioned_full": "rater_conditioned_full_formal_v1",
+      "rater_conditioned_annotator_only": "rater_conditioned_annotator_only_formal_v1",
+      "unconditioned_mc_dropout_segmentation": "unconditioned_mc_dropout_segmentation_formal_v1"
+    },
+    "1": {
+      "direct_image_regression": "direct_image_regression_formal_v1",
+      "rater_conditioned_full": "rater_conditioned_full_formal_v1",
+      "rater_conditioned_annotator_only": "rater_conditioned_annotator_only_formal_v1",
+      "unconditioned_mc_dropout_segmentation": "unconditioned_mc_dropout_segmentation_formal_v2"
+    },
+    "2": {
+      "direct_image_regression": "direct_image_regression_formal_v1",
+      "rater_conditioned_full": "rater_conditioned_full_formal_v1",
+      "rater_conditioned_annotator_only": "rater_conditioned_annotator_only_formal_v1",
+      "unconditioned_mc_dropout_segmentation": "unconditioned_mc_dropout_segmentation_formal_v2"
+    }
+  },
+  "previously_opened_held_out_test_used": false
+}

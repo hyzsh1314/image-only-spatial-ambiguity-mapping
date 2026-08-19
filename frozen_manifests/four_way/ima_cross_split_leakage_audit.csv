@@ -1,0 +1,11 @@
+audit_check,status,count,detail
+duplicate_image_id_rows,PASS,0,Ready IMA++ cohort must contain one row per ISIC image identifier.
+group_component_cross_split,PASS,0,Each patient/lesion/duplicate connected component must occur in exactly one split.
+patient_id_cross_split,PASS,0,Patient IDs observed in >1 split; affected image rows=0.
+lesion_id_cross_split,PASS,0,Lesion IDs observed in >1 split; affected image rows=0.
+exact_file_sha256_cross_split,PASS,0,Exact file_sha256 duplicate clusters must not span splits.
+accepted_near_duplicate_cross_split,PASS,0,All exact or high-confidence near-duplicate pairs were merged before split allocation.
+empty_split,PASS,0,Each named role must contain at least one image.
+split_missing_binary_diagnostic_class,PASS,0,Each split must include benign and malignant label-eligible cases for downstream analysis.
+image_fallback_group_rows,LIMITATION,1292,Rows without usable patient or lesion metadata; isolated by image ID and protected by image duplicate audit.
+group_components_total,INFO,2200,Number of connected grouping components allocated as indivisible units.

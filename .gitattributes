@@ -1,0 +1,2 @@
+# Keep manifest fragments byte-stable when a clone uses text conversion.
+*.csv.part-* -text

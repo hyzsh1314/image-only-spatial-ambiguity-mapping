@@ -1,0 +1,6 @@
+{
+  "data\\experiments\\major_revision\\stage_a_grouped_four_way_split\\ima_four_way_split_manifest.csv": "dd0ca74daf1f160f4b3d6b32f795dc74fb1c22e1472407d8f40359671a36532e",
+  "data\\experiments\\major_revision\\stage_j_resolution_invariant_rater_targets\\image_level_rater_adjusted_targets.csv": "9ef3f39195a6782a57a8b20cfacd9579bc651794bed1eff7db93d74d4fcf9367",
+  "data\\experiments\\major_revision\\stage_a_grouped_four_way_split\\ima_duplicate_pairs.csv": "96c484b052f9cebb8ee949fbcb9af3ea2b824cc99a403d596f983abaadc2dfb6",
+  "code\\scripts\\67_freeze_spatial_ablation_grouped_nested_oof_protocol.py": "953136e5754c299c786aa888afa03ec80f0057d64a700f3ee35a5bf04056d41a"
+}

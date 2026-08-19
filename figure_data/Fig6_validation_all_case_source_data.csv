@@ -1,0 +1,13 @@
+analysis,budget,strategy,metric,bootstrap_valid_replicates,estimate,ci_low,ci_high
+all_validation_ambiguity_burden,0.1,model,utility_captured_fraction,2000,0.2236016322970533,0.175499858335434,0.2714121172735205
+all_validation_ambiguity_burden,0.1,model_minus_random,utility_captured_fraction,2000,0.122580748833426,0.0577397810356901,0.1884140856895475
+all_validation_ambiguity_burden,0.1,oracle,utility_captured_fraction,2000,0.4254776280575895,0.3844751690979383,0.4741466229736085
+all_validation_ambiguity_burden,0.1,random,utility_captured_fraction,2000,0.1010208834636272,0.0575474037991277,0.1472688565630109
+all_validation_ambiguity_burden,0.2,model,utility_captured_fraction,2000,0.4104236131013138,0.350390896268258,0.4733513797987984
+all_validation_ambiguity_burden,0.2,model_minus_random,utility_captured_fraction,2000,0.2091538934095382,0.121010818217157,0.2971508207932607
+all_validation_ambiguity_burden,0.2,oracle,utility_captured_fraction,2000,0.6979265581003317,0.6432496275041977,0.7578667476451834
+all_validation_ambiguity_burden,0.2,random,utility_captured_fraction,2000,0.2012697196917756,0.143554294556448,0.2635495719933962
+all_validation_ambiguity_burden,0.3,model,utility_captured_fraction,2000,0.5449526597228526,0.4801989838865177,0.6163881977977768
+all_validation_ambiguity_burden,0.3,model_minus_random,utility_captured_fraction,2000,0.2441969820372325,0.1517924954639982,0.3430113284622858
+all_validation_ambiguity_burden,0.3,oracle,utility_captured_fraction,2000,0.8715144816781166,0.8271022809401879,0.9208623465399842
+all_validation_ambiguity_burden,0.3,random,utility_captured_fraction,2000,0.3007556776856199,0.234839433665066,0.3679611310758197

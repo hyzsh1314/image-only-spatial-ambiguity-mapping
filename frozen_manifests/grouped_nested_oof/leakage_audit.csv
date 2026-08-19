@@ -1,0 +1,10 @@
+outer_fold,audit,value,pass
+0,groups_crossing_nested_roles,0,True
+0,exact_image_hashes_crossing_nested_roles,0,True
+0,known_duplicate_pairs_crossing_nested_roles,0,True
+1,groups_crossing_nested_roles,0,True
+1,exact_image_hashes_crossing_nested_roles,0,True
+1,known_duplicate_pairs_crossing_nested_roles,0,True
+2,groups_crossing_nested_roles,0,True
+2,exact_image_hashes_crossing_nested_roles,0,True
+2,known_duplicate_pairs_crossing_nested_roles,0,True

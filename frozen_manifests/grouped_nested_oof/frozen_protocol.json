@@ -1,0 +1,90 @@
+{
+  "created_utc": "2026-07-24T05:33:38.343132+00:00",
+  "status": "frozen_before_new_training_or_spatial_map_evaluation",
+  "cohort": {
+    "included_original_roles": [
+      "training",
+      "model_selection_validation",
+      "independent_calibration"
+    ],
+    "excluded_original_role": "held_out_test",
+    "n_images": 2155,
+    "n_groups": 1977,
+    "rationale": "The previously opened held-out test is excluded. All predictions are generated out-of-fold under an outer group split; early stopping uses only the corresponding inner validation groups."
+  },
+  "split_design": {
+    "outer_folds": 3,
+    "inner_validation_fraction_of_outer_development_groups": 0.2,
+    "group_key": "stage_a frozen group_id",
+    "stratification": [
+      "original non-test role",
+      "global target quartile",
+      "human-mask count category (2, 3, 4+)"
+    ],
+    "seed": 2026072401
+  },
+  "target": {
+    "case_level_primary": "rater_adjusted_boundary_disagreement",
+    "spatial_reference": "pixelwise variance of letterboxed human binary masks; evaluated within the 2%-of-diagonal dilated union-of-human-boundaries band"
+  },
+  "models": {
+    "rater_conditioned_full": "ResNet18 U-Net conditioned on annotator, tool, and skill; virtual-rater probability variance is the spatial map",
+    "rater_conditioned_annotator_only_ablation": "same architecture and optimization, annotator conditioning only",
+    "unconditioned_mc_dropout_segmentation": "same U-Net backbone without rater conditioning; MC-dropout samples form the probabilistic segmentation baseline",
+    "direct_image_regression": "ResNet18 image-only scalar regressor trained directly on the frozen rater-adjusted boundary disagreement target"
+  },
+  "training": {
+    "image_size": 256,
+    "maximum_epochs": 24,
+    "early_stopping_patience": 6,
+    "batch_size": 16,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "dropout": 0.2,
+    "pretrained_encoder": "data/pretrained/resnet18-f37072fd.pth",
+    "one_fixed_seed_per_outer_fold": [
+      2026072411,
+      2026072412,
+      2026072413
+    ],
+    "selection_endpoint": "inner-validation total supervised loss"
+  },
+  "spatial_endpoints": {
+    "primary": [
+      "within-boundary-band pixelwise Spearman correlation",
+      "within-boundary-band pixelwise average precision for any human-mask disagreement"
+    ],
+    "secondary": [
+      "within-boundary-band AUROC",
+      "top-20%-predicted-uncertainty capture of empirical disagreement mass",
+      "top-10%-predicted-uncertainty capture of empirical disagreement mass"
+    ],
+    "comparators": [
+      "mean-segmentation predictive entropy",
+      "unconditioned MC-dropout probability variance"
+    ]
+  },
+  "case_level_endpoints": {
+    "primary": "Spearman correlation with frozen case-level target",
+    "secondary": [
+      "MAE",
+      "R-squared",
+      "AUROC and average precision for top-quartile target",
+      "annotation-allocation target enrichment at 10%, 20%, and 30% budgets"
+    ]
+  },
+  "inference": {
+    "virtual_rater_panel": "derived from outer-training masks only",
+    "mc_dropout_passes": 27,
+    "manual_masks_read_at_test_time": false,
+    "oracle_case_metadata_read_at_test_time": false
+  },
+  "statistics": {
+    "resampling_unit": "frozen group_id",
+    "bootstrap_replicates": 2000,
+    "confidence_level": 0.95,
+    "paired_method_contrasts": true,
+    "multiplicity": "Holm adjustment within spatial and case-level endpoint families"
+  },
+  "claim_rule": "If the full rater-conditioned model does not improve spatial localization and case-level ranking over both direct regression and probabilistic segmentation baselines, the manuscript will describe it as a feasibility comparison rather than a superior allocation method."
+}

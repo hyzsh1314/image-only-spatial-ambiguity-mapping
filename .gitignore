@@ -1,0 +1,22 @@
+# Public release exclusions
+data/raw/
+data/processed/
+data/pretrained/
+data/experiments/**/model_best.pt
+data/experiments/**/checkpoint*.pt
+data/experiments/**/training_history.csv
+*.pt
+*.pth
+*.ckpt
+*.log
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Generated outputs
+outputs/
+figures/*.png
+figures/*.pdf
+figures/*.svg
+figures/*.tiff

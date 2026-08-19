@@ -1,0 +1,25 @@
+map_method,map_method_label,metric,estimate,ci_low,ci_high,n_cases,n_groups
+rater_conditioned_full,Full rater-conditioned variance,spearman,0.33733730722669264,0.32850109231346586,0.34587619664307023,2155,1977
+rater_conditioned_full,Full rater-conditioned variance,average_precision,0.4693857258176971,0.4594010831121669,0.4794110080195732,2155,1977
+rater_conditioned_full,Full rater-conditioned variance,auroc,0.7485176528900304,0.7423883983963748,0.754850781741088,2155,1977
+rater_conditioned_full,Full rater-conditioned variance,average_precision_lift,2.2331323397620313,2.169774877794493,2.2963746016537305,2155,1977
+rater_conditioned_full,Full rater-conditioned variance,top10_mass_capture,0.2284082022869251,0.2221257804350078,0.23523754447817632,2155,1977
+rater_conditioned_full,Full rater-conditioned variance,top20_mass_capture,0.4184155196387621,0.408906511726536,0.42822598617714813,2155,1977
+rater_conditioned_full_mean_entropy,Full-model mean probability entropy,spearman,0.3450099126114341,0.3366310941900245,0.3536902301188538,2155,1977
+rater_conditioned_full_mean_entropy,Full-model mean probability entropy,average_precision,0.4727673221882831,0.46288393743897427,0.48277200353655914,2155,1977
+rater_conditioned_full_mean_entropy,Full-model mean probability entropy,auroc,0.757271301845157,0.751285505837813,0.7635829792073945,2155,1977
+rater_conditioned_full_mean_entropy,Full-model mean probability entropy,average_precision_lift,2.2620478153575174,2.197920564094594,2.3269226381285106,2155,1977
+rater_conditioned_full_mean_entropy,Full-model mean probability entropy,top10_mass_capture,0.2322001673426765,0.2255861460054066,0.23886096021707476,2155,1977
+rater_conditioned_full_mean_entropy,Full-model mean probability entropy,top20_mass_capture,0.4247161454527134,0.4150479135655562,0.43444844063941596,2155,1977
+rater_conditioned_annotator_only,Annotator-only variance,spearman,0.32837400855254806,0.32004416336942176,0.3370066493180112,2155,1977
+rater_conditioned_annotator_only,Annotator-only variance,average_precision,0.46117114467077297,0.4517691989739287,0.4705966742944504,2155,1977
+rater_conditioned_annotator_only,Annotator-only variance,auroc,0.7440647822765868,0.7378593297633533,0.7502281215012128,2155,1977
+rater_conditioned_annotator_only,Annotator-only variance,average_precision_lift,2.2270360133466474,2.1653022461729714,2.291699116714471,2155,1977
+rater_conditioned_annotator_only,Annotator-only variance,top10_mass_capture,0.22714044142171746,0.22076206981924854,0.23381535117308727,2155,1977
+rater_conditioned_annotator_only,Annotator-only variance,top20_mass_capture,0.41779030463896855,0.4079023741841894,0.4274646579374297,2155,1977
+unconditioned_mc_dropout_segmentation,MC-dropout variance,spearman,0.33852304130963223,0.3305722728596138,0.3469113841969081,2155,1977
+unconditioned_mc_dropout_segmentation,MC-dropout variance,average_precision,0.46652274009584005,0.45710438443662077,0.47556813016301147,2155,1977
+unconditioned_mc_dropout_segmentation,MC-dropout variance,auroc,0.754796910967845,0.7487928020253606,0.7608880952072451,2155,1977
+unconditioned_mc_dropout_segmentation,MC-dropout variance,average_precision_lift,2.278895658216154,2.2206886189719874,2.340656319026989,2155,1977
+unconditioned_mc_dropout_segmentation,MC-dropout variance,top10_mass_capture,0.23259926352248722,0.22597822400991271,0.23945117330738727,2155,1977
+unconditioned_mc_dropout_segmentation,MC-dropout variance,top20_mass_capture,0.4277932279076714,0.4177700965403625,0.4379446381425201,2155,1977

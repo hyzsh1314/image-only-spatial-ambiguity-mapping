@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-07-23T09:28:30.136058+00:00",
+  "script": "code\\scripts\\51_build_grouped_four_way_splits.py",
+  "script_sha256": "9e6bce060a7135fa8e53c903bde1782032a0c94a0f0837fa3fbe0d0185826691",
+  "seed": 20260723,
+  "split_ratios": {
+    "training": 0.6,
+    "model_selection_validation": 0.15,
+    "independent_calibration": 0.15,
+    "held_out_test": 0.1
+  },
+  "input_pair_manifest": "data\\processed\\manifests\\ima_softmask_training_pairs.csv",
+  "input_pair_manifest_sha256": "5bb3d46fb7d05f00633a6e29764c0e8a0acf5586c3ccb281f28ff5ea133818ca",
+  "input_image_metadata": "data\\raw\\ima_plus_plus\\img_metadata.csv",
+  "input_image_metadata_sha256": "5ebc23efdd91de68cc6df6e04365023f2318de574cc23b585ea64b5a800c6942",
+  "output_split_manifest_sha256": "dd0ca74daf1f160f4b3d6b32f795dc74fb1c22e1472407d8f40359671a36532e",
+  "n_ready_images": 2394,
+  "n_binary_diagnostic_images": 2385,
+  "n_group_components": 2200,
+  "disagreement_stratum_thresholds": {
+    "low_to_middle_cut": 0.09632433333333333,
+    "middle_to_high_cut": 0.20269633333333334
+  },
+  "near_duplicate_policy": {
+    "candidate_phash_distance": 12,
+    "near_phash_distance": 6,
+    "near_dhash_distance": 8,
+    "near_correlation": 0.985,
+    "near_mae": 0.05,
+    "merged_edges": 30
+  },
+  "hard_audit_status": "PASS"
+}
